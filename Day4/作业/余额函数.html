@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function Sum() {
+            let one = +prompt('请输入银行卡余额')
+            let date = +prompt('请输入食宿费用')
+            let sheng = +prompt('请输入生活消费')
+            let sum = one - date - sheng
+            alert(`银行卡剩余：${sum}元`)
+            return sum
+        }
+        let money = Sum()
+        document.write(`我的银行卡余额还有${money}元`)
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

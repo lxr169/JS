@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        // 1.打印0-20之间的整数, 将每个数输出到控制台\
+        let i = 1
+        // while (i <= 20) {
+        //     console.log(i)
+        //     i++
+        // }
+        //2.计算1-1000之间的和
+        // let sum = 0
+        // while (i <= 1000) {
+        //     sum += i
+        //     i++
+        // }
+        // console.log(sum)
+        // 4.用户登录验证
+        // let name = prompt('请输入用户名：')//要求为admin
+        // let pwd = prompt('请输入密码：')//要求为123456
+        // while (name !== 'admin' || pwd !== '123456') {
+        //     alert('登入失败请继续登入')
+        //     name = prompt('请输入用户名：')
+        //     pwd = prompt('请输入密码：')
+        // }
+        // alert('登入成功')
+        // 5.用户输入分数，根据分数奖励不同的车( 利用多分支语句 )
+        let sum = +prompt('请输入考试成绩：')
+        if (sum >= 90) {
+            alert('非常好奖励法拉利')
+        } else if (sum >= 80 && sum < 90) {
+            alert('还行奖励奥迪')
+        } else if (sum >= 60 && sum < 80) {
+            alert('继续加油奖励奥拓')
+        } else if (sum < 60) {
+            alert('不好好学直接打一顿')
+        }
+
+
+
+    </script>
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        // 初始化用户数据并保存
+        let sun1 = +prompt('请输入一个数字：')
+        let sun2 = +prompt('请输入一个数字：')
+        let sun3 = prompt('请输入想要做的运算：')
+        console.log(typeof (sun3), sun3);
+
+
+        switch (sun3) {
+            case '+':
+                document.write(sun1 + sun2)
+                break
+            case '-':
+                document.write(sun1 - sun2)
+                break
+            case '*':
+                document.write(sun1 * sun2)
+                break
+            case '/':
+                document.write(sun1 / sun3)
+                break
+            default:
+                document.write('无法执行操作请重新输入')
+        }
+    </script>
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+
+</html>

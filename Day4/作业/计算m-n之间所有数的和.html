@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        function sum(i) {
+            let sum = +prompt('请输入第一个数我能计算这两个数的和') || 0
+            let sum1 = +prompt('请输入第二个数我能计算这两个数的和') || 0
+            let sums = 0
+            for (let i = sum; i <= sum1; i++) {
+                sums += i
+            }
+            return sums
+        }
+        let nema = sum()
+        document.write(`和为${nema}`)
+    </script>
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+
+</html>

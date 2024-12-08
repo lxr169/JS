@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        table {
+            margin: auto;
+            text-align: center;
+            border-collapse: collapse;
+        }
+        table,th,td {
+        border: 1px solid black;
+        padding: 15px;
+        }
+        table caption {
+            margin: 15px 0;
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <!-- <table>
+         <caption>
+            <h2>订单确认</h2>
+         </caption>
+        <tr>
+            <th>商品名称</th>
+            <th>商品价格</th>
+            <th>商品数量</th>
+            <th>总价</th>
+            <th>收货地址</th>
+        </tr>
+        <tr>
+            <td>小米手机青春PLUS</td>
+            <td>1999元</td>
+            <td>3</td>
+            <td>5997元</td>
+            <td>北京顺义黑马程序员</td>
+        </tr>
+    </table> -->
+</body>
+<script>
+let address = prompt('请输如收货地址：') //prompt弹出输如框并保存数据给变量
+let Price = +prompt('请输入商品价格')    //同上
+let quantity = +prompt('请输入商品数量')
+let total = Price * quantity
+document.write(`
+    <table>
+        <!-- <th>订单确认</th> -->
+         <caption>
+            <h2>订单确认</h2>
+         </caption>
+        <tr>
+            <th>商品名称</th>
+            <th>商品价格</th>
+            <th>商品数量</th>
+            <th>总价</th>
+            <th>收货地址</th>
+        </tr>
+        <tr>
+            <td>小米手机青春PLUS</td>
+            <td>${Price}元</td>
+            <td>${quantity}</td>
+            <td>${total}元</td>
+            <td>${address}</td>
+        </tr>
+    </table>
+    `)
+    // let a = ''
+    // switch(a){
+    //     case  'wert':
+    //         console.log('wert');
+    //         break
+    //     case  'ttttt':
+    //         console.log('ttttt');
+    //         break
+    //     default:
+    //         console.log('无');
+            
+            
+    // }
+</script>
+</html>

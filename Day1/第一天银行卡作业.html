@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        table {
+            margin: auto;
+            /* padding: 50px; */
+            text-align: center;
+            border-collapse: collapse;
+        }
+
+        table,
+        th,
+        td {
+            padding: 15px;
+            border: 1px solid black;
+        }
+
+        table caption {
+            margin: 15px 0;
+            /* padding: 20px; */
+        }
+    </style>
+    <script>
+        let general = prompt('请输入银行卡总额:')
+        let electric = prompt('请输入电费:')
+        let wangfei = prompt('请输入网费:')
+        let shui = prompt('请输入水费:')
+        let zong = +general - electric - wangfei - shui
+        document.write(`
+    <table>
+        <caption>
+            <h2>2024年12月消费支出</h2>
+        </caption>
+        <tr>
+            <th>银行卡余额</th>
+            <th>水费</th>
+            <th>电费</th>
+            <th>网费</th>
+            <th>银行卡总额</th>
+        </tr>
+        <tr>
+            <td>${general}</td>
+            <td>${shui}</td>
+            <td>${electric}</td>
+            <td>${wangfei}</td>
+            <td>${zong}</td>
+        </tr>
+    </table>
+        `)        
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>
