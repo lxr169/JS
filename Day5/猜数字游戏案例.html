@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function getReom(min, max) {
+            return Math.floor(Math.random() * (max - min + 1)) + min
+        }
+        let sum = getReom(1, 1000)
+        alert('下面会生成一个1~1000的数字请猜一猜')
+        let data = +prompt('请输入数字：')
+        let sht = 1
+        while (data != sum) {
+            if (data > sum) {
+                data = +prompt('大了请在猜猜：')
+                sht++
+            } else {
+                data = +prompt('小了请在猜猜：')
+                sht++
+            }
+        }
+        alert(`恭喜你猜对了,你一共猜了${sht}次`)
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>
